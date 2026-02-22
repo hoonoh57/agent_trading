@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+
+# 환경
+.env
+.venv/
+venv/
+
+# 설정 (비밀번호)
+*.ini
+!config.ini.example
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 로그
+*.log
+logs/
+
+# 임시 스크립트
+fix_*.py
+show_*.py
+debug_*.py
+tune_*.py
+rebuild_*.py
+test_*.py
+setup_github.py
+
+# 기타
+*.bak
+*.tmp

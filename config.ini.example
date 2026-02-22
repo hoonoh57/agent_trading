@@ -1,0 +1,11 @@
+[database]
+host = localhost
+port = 3306
+user = your_username
+password = your_password
+databases = stock_information,agent_trade,stock_info
+
+[kiwoom]
+mock_server_host = localhost
+mock_server_port = 8082
+account_no = your_account_number
